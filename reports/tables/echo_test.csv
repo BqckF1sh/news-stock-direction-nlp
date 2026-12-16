@@ -1,0 +1,11 @@
+score_name,return,rho,ci_low,ci_high,n
+lexicon_lm,r_past,0.1111,0.0777,0.1443,4791
+lexicon_lm,r_gap,0.0537,0.0181,0.0897,4791
+lexicon_lm,r_intraday,0.0034,-0.0314,0.0387,4791
+lexicon_lm,r_label,0.0367,0.0039,0.0701,4791
+lexicon_lm,score_prev,0.1081,0.0778,0.1383,4779
+llm_few,r_past,0.2068,0.1735,0.2385,4791
+llm_few,r_gap,0.1091,0.0767,0.1409,4791
+llm_few,r_intraday,-0.0169,-0.0508,0.0158,4791
+llm_few,r_label,0.0661,0.0348,0.0968,4791
+llm_few,score_prev,0.2263,0.1988,0.2542,4779

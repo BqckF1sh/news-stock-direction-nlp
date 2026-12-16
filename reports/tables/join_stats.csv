@@ -1,0 +1,19 @@
+schritt,wert
+Rohzuordnungen Aktie x Meldung,162556.0
+eindeutige Meldungen,104954.0
+im Zeitraum,162454.0
+nach Entity Matching,89282.0
+nach Deduplizierung,89068.0
+Aktie-Tage,14930.0
+Anteil Lead aus summary,0.5583
+Anteil Lead aus content,0.1184
+Anteil Lead aus none,0.3232
+Anteil Meldungen mit mehreren Tickern,0.5604
+Meldungen je Aktie-Tag (Median),4.0
+Meldungen je Aktie-Tag (Mittel),5.9657
+Aktie-Tage train,8745.0
+Anteil steigt train,0.5182
+Aktie-Tage val,1394.0
+Anteil steigt val,0.5258
+Aktie-Tage test,4791.0
+Anteil steigt test,0.526

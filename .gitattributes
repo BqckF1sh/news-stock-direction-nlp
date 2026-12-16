@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Eingefrorene Dateien bleiben bytegenau, auf jedem Betriebssystem.
+reports/** -text
+docs/konfiguration.md -text

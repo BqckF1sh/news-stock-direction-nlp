@@ -1,0 +1,6 @@
+method,reference,mcc,mcc_reference,delta_mcc,delta_ci_low,delta_ci_high,p_raw,p_holm
+lexicon_lm,baseline_ticker_prior,0.0176,-0.0076,0.0252,-0.0217,0.0716,0.3623,0.7245
+lexicon_vader,baseline_ticker_prior,0.0213,-0.0076,0.0289,-0.0135,0.0708,0.1817,0.545
+tfidf_logreg,baseline_ticker_prior,-0.0131,-0.0076,-0.0055,-0.0431,0.0326,0.7865,0.7865
+finbert_logreg,baseline_ticker_prior,0.0375,-0.0076,0.0452,0.0073,0.082,0.0212,0.106
+llm_few,baseline_ticker_prior,0.0327,-0.0076,0.0403,0.0007,0.0789,0.0451,0.1804

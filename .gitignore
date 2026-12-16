@@ -1,0 +1,29 @@
+# Zugangsdaten
+.env
+
+# Daten (werden per Skript erzeugt, nicht committen)
+data/raw/*
+data/interim/*
+data/processed/*
+data/external/*
+!data/**/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Modelle / Caches
+*.pt
+*.bin
+*.safetensors
+.cache/
+
+# Betriebssystem / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
